@@ -1,0 +1,5 @@
+numpy
+brainflow
+pyautogui
+scikit-learn
+pure-python-adb
