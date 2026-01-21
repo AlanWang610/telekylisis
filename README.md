@@ -1,4 +1,4 @@
-# Telekylisis (τηλεκύλιση)
+# Telekylisis
 
 ## Name and etymology
 
